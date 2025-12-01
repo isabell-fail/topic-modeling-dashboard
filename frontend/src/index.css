@@ -1,0 +1,13 @@
+/* Tailwind v4 entry */
+@import "tailwindcss";
+
+/* Tell Tailwind which files to scan */
+@source "/index.html";
+@source "/src/**/*.{js,jsx,ts,tsx}";
+
+/* Needed for full height layout */
+html, body, #root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}

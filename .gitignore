@@ -1,0 +1,92 @@
+# ----------------------------------------------------------------------
+# Global OS junk
+# ----------------------------------------------------------------------
+.DS_Store
+Thumbs.db
+
+# ----------------------------------------------------------------------
+# Python backend
+# ----------------------------------------------------------------------
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+.venv/
+env/
+venv/
+
+# Python build and package artifacts
+build/
+dist/
+*.egg-info/
+pip-wheel-metadata/
+
+# pytest cache
+.pytest_cache/
+.coverage
+coverage.xml
+
+# ----------------------------------------------------------------------
+# FastAPI app / ML outputs
+# ----------------------------------------------------------------------
+backend/static/*.png
+backend/static/*.html
+
+# ----------------------------------------------------------------------
+# Node / React / Vite frontend
+# ----------------------------------------------------------------------
+frontend/node_modules/
+frontend/dist/
+frontend/dist-ssr/
+frontend/.vite/
+*.local
+
+# Vite cache
+vite.config.timestamp-*
+vite.config.js.timestamp-*
+
+# Log files
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# ----------------------------------------------------------------------
+# IDE / Editor settings
+# ----------------------------------------------------------------------
+# JetBrains / PyCharm
+.idea/
+
+# VS Code
+.vscode/*
+!.vscode/extensions.json
+
+# Other editor artifacts
+*.swp
+*.swo
+
+# ----------------------------------------------------------------------
+# Temporary files
+# ----------------------------------------------------------------------
+*.tmp
+*.temp
+*.bak
+*.backup
+
+# ----------------------------------------------------------------------
+# OS-specific
+# ----------------------------------------------------------------------
+ehthumbs.db
+desktop.ini
+
+# ----------------------------------------------------------------------
+# Project-level ignores
+# ----------------------------------------------------------------------
+
+help
+backend/tests/__pycache__/
+
